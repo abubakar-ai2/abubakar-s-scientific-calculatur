@@ -1,1 +1,0 @@
-# abubakar-s-scientific-calculatur
